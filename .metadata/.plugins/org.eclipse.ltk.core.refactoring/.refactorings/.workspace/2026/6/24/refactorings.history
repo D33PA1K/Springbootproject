@@ -1,0 +1,3 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<session version="1.0">&#x0A;<refactoring comment="Copy Project &apos;Practicearea&apos;" description="Copy Project &apos;Practicearea&apos;" destination="C:/SpringBootProject" element="/Practicearea" flags="7" id="org.eclipse.ltk.core.refactoring.copyproject.resource" name="Practiceareawithsecurity" stamp="1781064517323"/>&#x0A;<refactoring comment="Copy Project &apos;Practiceareawithsecurity&apos;" description="Copy Project &apos;Practiceareawithsecurity&apos;" destination="C:/SpringBootProject" element="/Practiceareawithsecurity" flags="7" id="org.eclipse.ltk.core.refactoring.copyproject.resource" name="Practiceareawithsecuritylog" stamp="1781083415762"/>
+</session>
